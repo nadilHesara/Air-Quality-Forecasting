@@ -1,6 +1,6 @@
 # Drift report
 
-Checked: 2026-11-23T11:33:23+00:00  •  window: last 60 days
+Checked: 2026-11-30T12:41:41+00:00  •  window: last 60 days
 
 **Drift detected: YES**
 
@@ -8,7 +8,7 @@ Checked: 2026-11-23T11:33:23+00:00  •  window: last 60 days
 
 ## Feature drift (PSI vs training reference)
 
-Reference built: 2026-11-16T10:24:14+00:00  •  alerts: 21  •  warnings: 1
+Reference built: 2026-11-23T11:33:32+00:00  •  alerts: 21  •  warnings: 1
 
 | Feature | PSI | Status |
 |---|---:|---|
